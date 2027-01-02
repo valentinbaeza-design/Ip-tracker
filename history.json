@@ -3340,20 +3340,6 @@
     ],
     "5678368": [
       {
-        "t": "2026-10-25T08:46:01.041Z",
-        "inRange": true,
-        "distToLower": 68,
-        "distToUpper": 32,
-        "totalReturnPct": -1.231372253670882,
-        "priceNow": 34.330047757333084,
-        "positionValueUSD": 174.88593199163628,
-        "feesValueUSD": 0.9716097107027275,
-        "ilPct": 0.08994860527236961,
-        "vsHoldUSD": 1.128775798642721,
-        "entryPriceUsed": true,
-        "vsHoldApprox": false
-      },
-      {
         "t": "2026-10-25T15:07:06.011Z",
         "inRange": true,
         "distToLower": 68.1,
@@ -6138,23 +6124,23 @@
         "vsHoldUSD": 2.9097272711526045,
         "entryPriceUsed": true,
         "vsHoldApprox": false
+      },
+      {
+        "t": "2027-01-02T10:56:04.546Z",
+        "inRange": true,
+        "distToLower": 43.8,
+        "distToUpper": 56.2,
+        "totalReturnPct": -37.238640225260006,
+        "priceNow": 30.936174756163897,
+        "positionValueUSD": 109.49668556604287,
+        "feesValueUSD": 2.249915512881704,
+        "ilPct": 0.7236528657628536,
+        "vsHoldUSD": 3.0365985614701287,
+        "entryPriceUsed": true,
+        "vsHoldApprox": false
       }
     ],
     "5705325": [
-      {
-        "t": "2026-10-25T08:46:01.041Z",
-        "inRange": false,
-        "distToLower": 112.1,
-        "distToUpper": -12.1,
-        "totalReturnPct": -100,
-        "priceNow": 14213.136362055258,
-        "positionValueUSD": 0,
-        "feesValueUSD": 0,
-        "ilPct": -100,
-        "vsHoldUSD": -57.96772863420162,
-        "entryPriceUsed": true,
-        "vsHoldApprox": false
-      },
       {
         "t": "2026-10-25T15:07:06.011Z",
         "inRange": false,
@@ -8938,6 +8924,20 @@
         "feesValueUSD": 0,
         "ilPct": -100,
         "vsHoldUSD": -33.366630280992176,
+        "entryPriceUsed": true,
+        "vsHoldApprox": false
+      },
+      {
+        "t": "2027-01-02T10:56:04.546Z",
+        "inRange": false,
+        "distToLower": 171.4,
+        "distToUpper": -71.4,
+        "totalReturnPct": -100,
+        "priceNow": 17366.735325325157,
+        "positionValueUSD": 0,
+        "feesValueUSD": 0,
+        "ilPct": -100,
+        "vsHoldUSD": -33.19745914737983,
         "entryPriceUsed": true,
         "vsHoldApprox": false
       }
@@ -12076,20 +12076,6 @@
     ],
     "6062599": [
       {
-        "t": "2026-10-25T08:46:01.041Z",
-        "inRange": true,
-        "distToLower": 27.1,
-        "distToUpper": 72.9,
-        "totalReturnPct": -5.753728072925625,
-        "priceNow": 2337.2137988798727,
-        "positionValueUSD": 65.50035571143034,
-        "feesValueUSD": 1.1506077953966458,
-        "ilPct": -5.437311012497162,
-        "vsHoldUSD": -2.615632454807198,
-        "entryPriceUsed": true,
-        "vsHoldApprox": false
-      },
-      {
         "t": "2026-10-25T15:07:06.011Z",
         "inRange": true,
         "distToLower": 27.2,
@@ -14872,6 +14858,20 @@
         "feesValueUSD": 1.578633636053004,
         "ilPct": -29.150439615521012,
         "vsHoldUSD": -16.505805986784658,
+        "entryPriceUsed": true,
+        "vsHoldApprox": false
+      },
+      {
+        "t": "2027-01-02T10:56:04.546Z",
+        "inRange": false,
+        "distToLower": -47.7,
+        "distToUpper": 147.7,
+        "totalReturnPct": -35.98656746766807,
+        "priceNow": 1525.1318712623497,
+        "positionValueUSD": 43.69539075684532,
+        "feesValueUSD": 1.5749087300198221,
+        "ilPct": -29.48411897725192,
+        "vsHoldUSD": -16.695019705203663,
         "entryPriceUsed": true,
         "vsHoldApprox": false
       }
